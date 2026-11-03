@@ -4,6 +4,7 @@ import Nav from "../components/Nav.astro";
 import PersonCard from "../components/PersonCard.astro";
 import SectionHeading from "../components/SectionHeading.astro";
 import Footer from "../components/Footer.astro";
+import EventDetails from "../components/EventDetails.astro";
 import { withBase } from "../lib/paths";
 import { awardCommittee, organizers, schedule, speakers, sponsors, topics, workshop } from "../data/workshop";
 
@@ -35,10 +36,10 @@ const sponsorCards = sponsors.map((sponsor) => ({
 }));
 
 const stats = [
-  { value: workshop.edition, label: "Workshop edition" },
-  { value: workshop.format, label: "Workshop format" },
-  { value: workshop.location, label: "Location" },
   { value: workshop.displayDates, label: "Workshop date" },
+  { value: `${workshop.eventTime} ${workshop.timeZone}`, label: "Workshop time" },
+  { value: workshop.room, label: "Room" },
+  { value: workshop.location, label: "Location" },
 ];
 
 const keyDates = workshop.dates;
@@ -55,9 +56,10 @@ const keyDates = workshop.dates;
     <div class="hero-lines" aria-hidden="true"></div>
 
     <div class="hero-content container">
-      <p class="eyebrow reveal">NeurIPS 2026 Workshop | Atlanta, Georgia | December 13, 2026</p>
+      <p class="eyebrow reveal">NeurIPS 2026 Workshop | {workshop.location}</p>
       <h1 class="reveal">{workshop.title}</h1>
       <p class="lead reveal">{workshop.tagline}</p>
+      <EventDetails />
       <div class="cta-row reveal">
         <a class="btn primary" href={withBase("cfp")}>Call for Papers</a>
         <a class="btn ghost" href={withBase("speakers")}>Invited Speakers</a>
@@ -83,7 +85,7 @@ const keyDates = workshop.dates;
             fragment across separate venues.
           </p>
           <p>
-            The half-day program includes moderated Q&A, contributed-paper spotlights, posters, and live demos
+            The full-day program includes moderated Q&A, contributed-paper spotlights, posters, and live demos
             across geometry, characteristics, sensing, and embodied AI in Atlanta, Georgia.
           </p>
         </div>
@@ -115,7 +117,7 @@ const keyDates = workshop.dates;
 
   <section id="program" class="section">
     <div class="container">
-      <SectionHeading title="Half-Day Program" subtitle="Workshop program" />
+      <SectionHeading title="Workshop Program" subtitle={`${workshop.eventDay}, ${workshop.eventDates} · Room ${workshop.room}`} />
       <div class="schedule-list reveal">
         {schedule.map((item) => (
           <div class="schedule-item">
@@ -132,7 +134,7 @@ const keyDates = workshop.dates;
 
   <section id="dates" class="section section-alt">
     <div class="container">
-      <SectionHeading title="Key Dates" subtitle={`${workshop.location}, ${workshop.eventDates}`} />
+      <SectionHeading title="Key Dates" subtitle={`${workshop.location} · ${workshop.eventDates} · ${workshop.eventTime} ${workshop.timeZone} · Room ${workshop.room}`} />
       <div class="date-grid reveal-stagger">
         {keyDates.map((date) => (
           <article class="date-card">
@@ -373,7 +375,7 @@ const keyDates = workshop.dates;
 
   .schedule-item {
     display: grid;
-    grid-template-columns: 96px 1fr;
+    grid-template-columns: 150px 1fr;
     gap: 1.25rem;
     padding: 1rem 1.25rem;
     border-bottom: 1px solid var(--glass-border);
@@ -626,7 +628,7 @@ const keyDates = workshop.dates;
       grid-template-columns: 1fr;
     }
     .schedule-item {
-      grid-template-columns: 72px 1fr;
+      grid-template-columns: 110px 1fr;
       gap: 0.9rem;
       padding: 0.95rem 1rem;
     }

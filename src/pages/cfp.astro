@@ -3,6 +3,7 @@ import Layout from "../layouts/Layout.astro";
 import Nav from "../components/Nav.astro";
 import SectionHeading from "../components/SectionHeading.astro";
 import Footer from "../components/Footer.astro";
+import EventDetails from "../components/EventDetails.astro";
 import { withBase } from "../lib/paths";
 import { topics, workshop } from "../data/workshop";
 ---
@@ -16,6 +17,7 @@ import { topics, workshop } from "../data/workshop";
       <p class="eyebrow reveal">NeurIPS 2026 Workshop | Atlanta, Georgia</p>
       <h1 class="reveal">Call for Papers</h1>
       <p class="lead reveal">{workshop.name}</p>
+      <EventDetails />
       <div class="cta-row reveal">
         <a class="btn ghost" href={withBase()}>Home</a>
       </div>

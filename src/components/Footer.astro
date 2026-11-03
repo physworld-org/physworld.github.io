@@ -1,9 +1,14 @@
 ---
-
+import { workshop } from "../data/workshop";
 ---
 
 <footer class="site-footer">
   <div class="container">
+    <p class="footer-event">
+      <time datetime={workshop.eventDateISO}>{workshop.eventDay}, {workshop.eventDates}</time>
+      <span aria-hidden="true"> · </span>{workshop.eventTime} {workshop.timeZone}
+      <span aria-hidden="true"> · </span>Room {workshop.room}
+    </p>
     <div class="footer-inner">
       <span class="copyright">© <span id="year"></span> PhysWorldAI Workshop</span>
       <a href="mailto:physicalworldai@hotmail.com" class="footer-email">physicalworldai@hotmail.com</a>
@@ -27,6 +32,13 @@
     gap: 1rem;
   }
 
+  .footer-event {
+    margin-bottom: 1rem;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+
   .copyright {
     color: var(--text-muted);
     font-size: 0.88rem;
@@ -44,6 +56,10 @@
   }
 
   @media (max-width: 600px) {
+    .footer-event {
+      text-align: center;
+    }
+
     .footer-inner {
       flex-direction: column;
       text-align: center;

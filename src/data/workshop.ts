@@ -6,12 +6,17 @@ export const workshop = {
   tagline:
     "Beyond pixels: understanding the physical world through geometry, characteristics, and multimodal sensing.",
   edition: "1st",
-  format: "Half day",
+  format: "Full day",
   expectedAttendees: "200-300 attendees",
   posterBoards: "20 poster boards",
   location: "Atlanta, Georgia",
   eventDates: "December 13, 2026",
   displayDates: "December 13",
+  eventDay: "Sunday",
+  eventDateISO: "2026-12-13",
+  eventTime: "08:00–17:00",
+  timeZone: "EST",
+  room: "C202–C204",
   specialRequests: "Streaming and recording",
   submissions: "Long papers up to 8 pages and extended abstracts up to 4 pages (Reference and Appendix are not included), in NeurIPS 2026 style.",
   review: "Double-blind review via OpenReview.",
@@ -297,15 +302,11 @@ export const speakers = [
 ];
 
 export const schedule = [
-  { time: "8:45", title: "Introduction and Opening Remarks" },
-  { time: "9:00", title: "Invited Talk 1 + Q&A", detail: "Geometry" },
-  { time: "9:35", title: "Invited Talk 2 + Q&A", detail: "Characteristics" },
-  { time: "10:10", title: "Coffee Break" },
-  { time: "10:25", title: "Invited Talk 3 + Q&A", detail: "Sensors" },
-  { time: "11:00", title: "Invited Talk 4 + Q&A", detail: "Cross-cutting" },
-  { time: "11:35", title: "Contributed Paper Spotlights" },
-  { time: "11:55", title: "Posters + Live Demos" },
-  { time: "12:40", title: "Closing Remarks" },
+  {
+    time: `${workshop.eventTime} ${workshop.timeZone}`,
+    title: "PhysWorldAI Workshop",
+    detail: "Detailed session schedule will be announced.",
+  },
 ];
 
 export const sponsors = [
