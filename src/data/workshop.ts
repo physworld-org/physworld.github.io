@@ -309,6 +309,15 @@ export const schedule = [
   },
 ];
 
+export const challenges = [
+  {
+    name: "nuReasoning Challenge 2026",
+    description:
+      "Benchmarking trajectory planning and spatial, driving, and counterfactual reasoning for end-to-end autonomous driving.",
+    url: "https://huggingface.co/spaces/nureasoning/nureasoning-challenge-2026",
+  },
+];
+
 export const sponsors = [
   {
     name: "2077AI",
