@@ -20,7 +20,6 @@ import { withBase } from "../lib/paths";
           <strong>{posterSession.room}, Atlanta</strong>
         </p>
       </div>
-      <a class="pdf" href={withBase("posters/PhysWorldAI-Poster-Directory.pdf")}>Download directory (PDF)</a>
     </header>
     <section aria-labelledby="directory-title">
       <h2 id="directory-title">Board assignments</h2>
@@ -80,8 +79,6 @@ import { withBase } from "../lib/paths";
   h1 { margin: .6rem 0 .8rem; }
   .when { display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; color: var(--text-secondary); }
   .when strong { color: var(--text); }
-  .pdf { padding: .65rem 1.1rem; font-size: .95rem; font-weight: 600; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent-bright); }
-  .pdf:hover { background: var(--accent); color: var(--bg-deep); }
   section { padding-top: 2rem; }
   h2 { font-size: clamp(1.8rem,3.5vw,2.5rem); }
   .directions { margin: .45rem 0 1.1rem; color: var(--text-secondary); }
