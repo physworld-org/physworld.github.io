@@ -116,15 +116,16 @@ const keyDates = workshop.dates;
   </section>
 
   <section id="program" class="section">
-    <div class="container">
-      <SectionHeading title="Workshop Schedule" subtitle={`${workshop.eventDay}, ${workshop.eventDates} · All times ${workshop.timeZone} · Room ${workshop.room}`} />
+    <div class="container" id="schedule">
+      <SectionHeading title="Workshop Schedule" subtitle={`${workshop.eventDay}, ${workshop.eventDates} · All times ${workshop.timeZone} · Talks in ${workshop.room}`} />
       <div class="schedule-list reveal">
         {schedule.map((item) => (
-          <div class="schedule-item">
+          <div class:list={["schedule-item", { "poster-slot": item.href }]}>
             <time>{item.time}</time>
             <div>
               <h3>{item.title}</h3>
               {item.detail && <p>{item.detail}</p>}
+              {item.href && <a class="board-link" href={withBase(item.href)}>View poster assignments</a>}
             </div>
           </div>
         ))}
@@ -402,6 +403,15 @@ const keyDates = workshop.dates;
   }
   .schedule-item:last-child {
     border-bottom: none;
+  }
+  .poster-slot {
+    box-shadow: inset 3px 0 var(--mint);
+    background: rgba(105, 214, 200, 0.06);
+  }
+  .board-link {
+    color: var(--mint);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
   .schedule-item time {
     color: var(--accent-bright);

@@ -8,7 +8,7 @@ export const workshop = {
   edition: "1st",
   format: "Full day",
   expectedAttendees: "200-300 attendees",
-  posterBoards: "20 poster boards",
+  posterBoards: "15 double-sided boards",
   location: "Atlanta, Georgia",
   eventDates: "December 13, 2026",
   displayDates: "December 13",
@@ -301,6 +301,15 @@ export const speakers = [
   },
 ];
 
+export const posterSession = {
+  title: "Poster Session",
+  time: "12:10–13:00",
+  room: "Hall C1",
+  frontBoards: "A602–A616",
+  backBoards: "A702–A716",
+  href: "posters/",
+};
+
 export const schedule = [
   {
     time: "09:00–10:00",
@@ -316,6 +325,12 @@ export const schedule = [
     time: "11:10–12:00",
     title: "Noah Snavely",
     detail: "Invited talk · Cornell University / Cornell Tech / Google DeepMind",
+  },
+  {
+    time: posterSession.time,
+    title: posterSession.title,
+    detail: `${posterSession.room} · Boards ${posterSession.frontBoards} and ${posterSession.backBoards}`,
+    href: posterSession.href,
   },
   {
     time: "13:10–14:00",

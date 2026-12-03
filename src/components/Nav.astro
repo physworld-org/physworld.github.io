@@ -8,6 +8,7 @@ const { currentPage = "/" } = Astro.props;
 const links = [
   { href: withBase("#overview"), current: "/#overview", label: "Overview" },
   { href: withBase("#program"), current: "/#program", label: "Schedule" },
+  { href: withBase("posters/"), current: "/posters", label: "Posters" },
   { href: withBase("cfp"), current: "/cfp", label: "Submission" },
   { href: withBase("speakers"), current: "/speakers", label: "Speakers" },
   { href: withBase("#committee"), current: "/#committee", label: "Committee" },
@@ -263,9 +264,15 @@ const links = [
       border-left: 1px solid var(--glass-border);
       transform: translateX(100%);
       transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      visibility: hidden;
+      pointer-events: none;
     }
 
-    .nav-links.open { transform: translateX(0); }
+    .nav-links.open {
+      transform: translateX(0);
+      visibility: visible;
+      pointer-events: auto;
+    }
 
     .nav-links a {
       font-size: 1.05rem;

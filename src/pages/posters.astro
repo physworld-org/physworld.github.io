@@ -1,0 +1,121 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Nav from "../components/Nav.astro";
+import Footer from "../components/Footer.astro";
+import posters from "../data/posters.json";
+import { posterSession, workshop } from "../data/workshop";
+import { withBase } from "../lib/paths";
+---
+
+<Layout title="Poster Session | PhysWorldAI" description="Find your paper and poster board at the PhysWorldAI workshop at NeurIPS 2026 in Atlanta.">
+  <Nav currentPage="/posters" />
+  <main class="directory container">
+    <header class="session">
+      <div>
+        <a class="back" href={withBase("#schedule")}>Workshop schedule</a>
+        <h1>{posterSession.title}</h1>
+        <p class="when">
+          <time datetime={workshop.eventDateISO}>{workshop.eventDay}, {workshop.eventDates}</time>
+          <strong>{posterSession.time} {workshop.timeZone}</strong>
+          <strong>{posterSession.room}, Atlanta</strong>
+        </p>
+      </div>
+      <a class="pdf" href={withBase("posters/PhysWorldAI-Poster-Directory.pdf")}>Download directory (PDF)</a>
+    </header>
+    <section aria-labelledby="directory-title">
+      <h2 id="directory-title">Board assignments</h2>
+      <p class="directions">Boards {posterSession.frontBoards} and {posterSession.backBoards}. Left and Right are as you face the numbered board.</p>
+      <div class="tools">
+        <div class="search" hidden id="poster-search">
+          <label for="lookup">Find a poster</label>
+          <input id="lookup" type="search" placeholder="Paper ID, title, or board" autocomplete="off" />
+        </div>
+        <p class="count" role="status" aria-live="polite" id="result-count">{posters.length} main-track papers</p>
+      </div>
+      <table aria-labelledby="directory-title">
+        <thead><tr><th scope="col">Paper ID</th><th scope="col">Paper title</th><th scope="col">Board / Position</th></tr></thead>
+        <tbody>
+          {posters.map((poster) => (
+            <tr data-id={poster.id} data-board={poster.board}>
+              <td class="paper-id">#{poster.id}</td>
+              <td class="paper-title">{poster.link ? <a href={poster.link}>{poster.title}</a> : poster.title}</td>
+              <td class="location"><strong>{poster.board}</strong> <span>{poster.position}</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p id="no-results" hidden>No posters match your search. Try another paper ID, title, or board.</p>
+    </section>
+  </main>
+  <Footer />
+</Layout>
+
+<script>
+  const search = document.querySelector<HTMLInputElement>("#lookup")!;
+  const status = document.querySelector("#result-count")!;
+  const empty = document.querySelector<HTMLElement>("#no-results")!;
+  const rows = Array.from(document.querySelectorAll<HTMLTableRowElement>("tr[data-id]"));
+  const normalize = (text: string) => text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
+  const indexed = rows.map(row => ({row, text: normalize(row.innerText)}));
+  document.querySelector<HTMLElement>("#poster-search")!.hidden = false;
+  search.addEventListener("input", () => {
+    const query = normalize(search.value.trim());
+    const paperId = query.match(/^#?(\d+)$/);
+    const words = query.split(/\s+/);
+    let count = 0;
+    for (const {row, text} of indexed) {
+      const match = paperId ? row.dataset.id === paperId[1] : words.every(word => text.includes(word));
+      row.hidden = !match;
+      if (match) count++;
+    }
+    status.textContent = query ? `${count} of ${rows.length} papers` : `${rows.length} main-track papers`;
+    empty.hidden = count !== 0;
+  });
+</script>
+
+<style>
+  .directory { padding-top: 8rem; padding-bottom: 5rem; }
+  .session { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; border-bottom: 1px solid var(--glass-border); padding-bottom: 2rem; }
+  .back { font-size: .95rem; color: var(--mint); text-decoration: underline; text-underline-offset: .25em; }
+  h1 { margin: .6rem 0 .8rem; }
+  .when { display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; color: var(--text-secondary); }
+  .when strong { color: var(--text); }
+  .pdf { padding: .65rem 1.1rem; font-size: .95rem; font-weight: 600; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent-bright); }
+  .pdf:hover { background: var(--accent); color: var(--bg-deep); }
+  section { padding-top: 2rem; }
+  h2 { font-size: clamp(1.8rem,3.5vw,2.5rem); }
+  .directions { margin: .45rem 0 1.1rem; color: var(--text-secondary); }
+  .tools { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.1rem; flex-wrap: wrap; margin: 0 0 1rem; }
+  .search { width: min(100%, 24rem); }
+  .search label { display: block; margin-bottom: .25rem; font-size: .9rem; font-weight: 600; }
+  input { width: 100%; padding: .62rem .85rem; background: var(--bg-raised); color: var(--text); border: 1px solid #666c77; border-radius: var(--radius-sm); font: inherit; }
+  input::placeholder { color: #aaaeb5; }
+  :is(input, a):focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
+  .count { color: var(--text-secondary); font-size: .9rem; font-variant-numeric: tabular-nums; }
+  table { width: 100%; border-collapse: collapse; text-align: left; }
+  th { color: var(--text-secondary); background: var(--bg-raised); font-size: .88rem; font-weight: 650; }
+  th, td { padding: .85rem 1rem; border-bottom: 1px solid var(--glass-border); }
+  .paper-id { color: var(--text-secondary); font-variant-numeric: tabular-nums; width: 7rem; }
+  .paper-title { line-height: 1.45; }
+  .paper-title a { color: var(--text); }
+  .paper-title a:hover { color: var(--accent-bright); text-decoration: underline; }
+  .location { width: 10.5rem; white-space: nowrap; }
+  .location strong { color: var(--mint); font-variant-numeric: tabular-nums; }
+  .location span { margin-left: .45rem; color: var(--text-secondary); }
+  #no-results { padding: 1.5rem 1rem; color: var(--text-secondary); }
+  [hidden] { display: none !important; }
+  @media (max-width: 640px) {
+    .directory { padding-top: 6.5rem; }
+    .session { gap: 1rem; padding-bottom: 1.4rem; }
+    .when time { width: 100%; }
+    .tools { gap: .5rem; }
+    .search { width: 100%; }
+    table, tbody { display: block; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    tbody tr { display: grid; grid-template-columns: 1fr auto; gap: .3rem 1rem; padding: .75rem 0; border-top: 1px solid var(--glass-border); }
+    td { padding: 0; border: none; }
+    .paper-id { grid-column: 1; grid-row: 1; width: auto; }
+    .location { grid-column: 2; grid-row: 1; width: auto; }
+    .paper-title { grid-column: 1 / -1; grid-row: 2; }
+  }
+</style>

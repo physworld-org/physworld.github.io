@@ -1,0 +1,414 @@
+[
+  {
+    "id": 1,
+    "title": "You Cannot See a Kilogram: Identifiability-First Audits for Physical-Property Prediction from Video",
+    "board": "A602",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165848"
+  },
+  {
+    "id": 3,
+    "title": "Benchmarking Fine-Grained Spatio-Temporal Awareness in Embodied Brain Models",
+    "board": "A602",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165874"
+  },
+  {
+    "id": 5,
+    "title": "Geometry Is All You Predict: Appearance Is Redundant in Feed-Forward 3D Gaussian Splatting",
+    "board": "A603",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165859"
+  },
+  {
+    "id": 9,
+    "title": "BitGrout: Completing a Physical Depth Sensor with a Value-Exact Multiplexer and a Learned INT8 Fill at Sensor Rate",
+    "board": "A603",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165870"
+  },
+  {
+    "id": 14,
+    "title": "LeVLWM: Text-Goal Control with a Single Vision-Language World Model",
+    "board": "A604",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165864"
+  },
+  {
+    "id": 18,
+    "title": "Embodied XAI: Tracing Hierarchical Agent Decisions via 4D Spatio-Temporal Saliency",
+    "board": "A604",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165836"
+  },
+  {
+    "id": 22,
+    "title": "WEAVER, Better, Faster, Longer: An Effective World Model for Robotic Manipulation",
+    "board": "A605",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165880"
+  },
+  {
+    "id": 23,
+    "title": "Sparse-GS2Mesh: 3D Gaussian Splatting Guided by Novel Stereo Views and 2DGS for Sparse View Surface Reconstruction",
+    "board": "A605",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165835"
+  },
+  {
+    "id": 24,
+    "title": "Inter-Sensor Delay as a Learnable Physical Characteristic",
+    "board": "A606",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165829"
+  },
+  {
+    "id": 25,
+    "title": "ConfAL-WM: Confidence-Guided Active Learning for Action-Conditioned World Models",
+    "board": "A606",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165850"
+  },
+  {
+    "id": 27,
+    "title": "Improving Weak World Models Behind Strong Agents in Atari Pong",
+    "board": "A607",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165852"
+  },
+  {
+    "id": 28,
+    "title": "Cross-View Representation Alignment for Robust Multi-View Driver Action Recognition",
+    "board": "A607",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165865"
+  },
+  {
+    "id": 29,
+    "title": "Grounding Spatial Relations in a Compact World Model: Instruction Leakage and a Goal-Free Dynamics Fix",
+    "board": "A608",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165840"
+  },
+  {
+    "id": 30,
+    "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+    "board": "A608",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165839"
+  },
+  {
+    "id": 32,
+    "title": "ImpedanceMimic: Learned Impedance as an Action Space for Force-Accurate Motion Imitation",
+    "board": "A609",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165853"
+  },
+  {
+    "id": 34,
+    "title": "Continuous 3D Dip Field and Velocity interpolation from sparse 2D Seismic Survey with Sinusoidal Implicit Neural Networks (SIREN)",
+    "board": "A609",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165871"
+  },
+  {
+    "id": 37,
+    "title": "3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability",
+    "board": "A610",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165851"
+  },
+  {
+    "id": 38,
+    "title": "Wild-World: Spatially Grounded Action-Conditioned RGB-D-Semantic World Modeling for Field Robotics",
+    "board": "A610",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165881"
+  },
+  {
+    "id": 47,
+    "title": "STORM-World: A Physics-Informed, Intervention-Aware World Model for Counterfactual Storm Simulation",
+    "board": "A611",
+    "position": "Left"
+  },
+  {
+    "id": 48,
+    "title": "TRIM: Trocar-Referenced Instrument Motion for Physically Grounded Surgical World Models",
+    "board": "A611",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165867"
+  },
+  {
+    "id": 49,
+    "title": "PIGS: Peridynamics-Informed Gaussian Splatting for Physics-Based Object Damage Modeling",
+    "board": "A612",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165849"
+  },
+  {
+    "id": 51,
+    "title": "What Do Multi-View Photometric Residuals Actually Measure?",
+    "board": "A612",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165861"
+  },
+  {
+    "id": 54,
+    "title": "ECHO: Diagnosing Spatial Cue Access in Audio-Language Models",
+    "board": "A613",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165858"
+  },
+  {
+    "id": 58,
+    "title": "Event-Guided Dynamic Reconstruction under Extreme Motion Blur",
+    "board": "A613",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165879"
+  },
+  {
+    "id": 59,
+    "title": "Counterfactual Action Evaluation, Observation Bottlenecks, and Representation Geometry in Joint-Embedding Predictive World Models",
+    "board": "A614",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165869"
+  },
+  {
+    "id": 60,
+    "title": "Laplacian Analysis Meets Dynamics Modelling: Gaussian Splatting for 4D Reconstruction",
+    "board": "A614",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165863"
+  },
+  {
+    "id": 63,
+    "title": "IGNITE Tokamak World Model Architecture",
+    "board": "A615",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165828"
+  },
+  {
+    "id": 64,
+    "title": "Unposed 3DGS Reconstruction with Probabilistic Procrustes Mapping",
+    "board": "A615",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165846"
+  },
+  {
+    "id": 65,
+    "title": "Marginally Realistic, Jointly Impossible: Marginal Sample Quality Is Not a Proxy for Physical Validity in Multimodal Diffusion",
+    "board": "A616",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165862"
+  },
+  {
+    "id": 66,
+    "title": "EchoProps: Can Multimodal Foundation Models Hear Physical Properties?",
+    "board": "A616",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165844"
+  },
+  {
+    "id": 68,
+    "title": "Compression Is Not Regularisation in Material Field Inference",
+    "board": "A702",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165876"
+  },
+  {
+    "id": 69,
+    "title": "Physics-guided Rolling Polarization Estimation (PRoPE)",
+    "board": "A702",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165834"
+  },
+  {
+    "id": 70,
+    "title": "Decision-Level Auditing of Latent Robot World Models",
+    "board": "A703",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165855"
+  },
+  {
+    "id": 71,
+    "title": "WorldMirror: Agentic Real-to-Sim Generation of Interactive Worlds from In-the-Wild Robot Demonstrations",
+    "board": "A703",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165873"
+  },
+  {
+    "id": 72,
+    "title": "Separating Environment and Sensor Shift from Acquisition Protocol in Physical Vision Benchmarks",
+    "board": "A704",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165878"
+  },
+  {
+    "id": 73,
+    "title": "Is This 3D Asset Usable? Beyond the Beauty Render for Asset Curation",
+    "board": "A704",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165875"
+  },
+  {
+    "id": 74,
+    "title": "Token-Budgeted Candidate Retrieval for 3D Scene-Grounded VLMs: Category Names vs. Pairwise Geometry",
+    "board": "A705",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165831"
+  },
+  {
+    "id": 75,
+    "title": "SPhyR: An Environment for Spatial-Physical Reasoning with a Simulation Verifier",
+    "board": "A705",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165854"
+  },
+  {
+    "id": 77,
+    "title": "When Does Domain Adaptation Help on Physical Vibration Sensors? A Held-Out-Bearing Study of Neural-Operator and Convolutional Models",
+    "board": "A706",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165827"
+  },
+  {
+    "id": 78,
+    "title": "Efficient Analog-Initialized Latent Transport for Spatially Coherent Probabilistic Downscaling from Global to Kilometer Scales",
+    "board": "A706",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165843"
+  },
+  {
+    "id": 83,
+    "title": "What Words Keep of a Place: Zero-Shot Language Reasoning for Cross-View Geo-Localization",
+    "board": "A707",
+    "position": "Left",
+    "link": "https://openreview.net/forum?id=6ZIrAxXUO5"
+  },
+  {
+    "id": 84,
+    "title": "Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models",
+    "board": "A707",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165841"
+  },
+  {
+    "id": 85,
+    "title": "Do Deep Stereo Models Learn Shape Priors?",
+    "board": "A708",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165833"
+  },
+  {
+    "id": 86,
+    "title": "Geometry Is Not a Prompt: What Physical-World Agents Should Compute Instead of Infer",
+    "board": "A708",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165872"
+  },
+  {
+    "id": 93,
+    "title": "Assessing the Gameability of Vision Language Model Judges for World Model Video Evaluation",
+    "board": "A709",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165857"
+  },
+  {
+    "id": 94,
+    "title": "Infinite Token Streaming via Time-based Voxel Grid for Visual Geometry Grounded Transformers",
+    "board": "A709",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165842"
+  },
+  {
+    "id": 95,
+    "title": "Context without Commitment: Robust Dense Correspondence under Non-Rigid Deformation",
+    "board": "A710",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165838"
+  },
+  {
+    "id": 96,
+    "title": "Do Vision Models Learn Physical Constraints or Rendering Shortcuts? A Counterfactual Benchmark for Grounded Physical Consistency",
+    "board": "A710",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165832"
+  },
+  {
+    "id": 97,
+    "title": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
+    "board": "A711",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165847"
+  },
+  {
+    "id": 102,
+    "title": "TrajReasoner: Metric Trajectory Reasoning in VLMs for Physical-World Embodied Agents",
+    "board": "A711",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165860"
+  },
+  {
+    "id": 109,
+    "title": "AssemState: Manual and Physical-State-Guided Reasoning for Zero-shot Furniture Assembly",
+    "board": "A712",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165837"
+  },
+  {
+    "id": 110,
+    "title": "Toward a Multimodal Foundation Model for Plasma State Reconstruction",
+    "board": "A712",
+    "position": "Right",
+    "link": "https://openreview.net/forum?id=36f0lzIhQH"
+  },
+  {
+    "id": 111,
+    "title": "MineOcclude: Separating Visual Evidence, History, and Motion Predictability",
+    "board": "A713",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165868"
+  },
+  {
+    "id": 112,
+    "title": "How Do World Action Models Use Their Imagined Futures? Evidence from Mechanistic Interventions",
+    "board": "A713",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165866"
+  },
+  {
+    "id": 114,
+    "title": "Neural Operators for Cardiac Field Reconstruction from Simulated Magnetic Sensors",
+    "board": "A714",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165830"
+  },
+  {
+    "id": 116,
+    "title": "Scale2Real: Dimensionless Physical Representations for Cross-Scale Humanoid Locomotion",
+    "board": "A714",
+    "position": "Right",
+    "link": "https://openreview.net/forum?id=3N5VZU8Fk6"
+  },
+  {
+    "id": 118,
+    "title": "EnsAug: Augmentation-Driven Ensembles for Human Motion Sequence Analysis",
+    "board": "A715",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165856"
+  },
+  {
+    "id": 119,
+    "title": "Geometric Confidence as an Uncertainty Oracle for World-Model Perception: When Does Monocular Depth Help Classical Stereo?",
+    "board": "A715",
+    "position": "Right",
+    "link": "https://neurips.cc/virtual/2026/165845"
+  },
+  {
+    "id": 122,
+    "title": "Evaluating Physical Probes for Task Decisions under Hidden Dynamics",
+    "board": "A716",
+    "position": "Left",
+    "link": "https://neurips.cc/virtual/2026/165877"
+  }
+]

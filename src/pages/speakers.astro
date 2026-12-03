@@ -57,7 +57,7 @@ const speakerCards = speakers.map((speaker) => ({
 
   <section id="program" class="section section-alt">
     <div class="container">
-      <SectionHeading title="Workshop Schedule" subtitle={`${workshop.eventDay}, ${workshop.eventDates} · All times ${workshop.timeZone} · Room ${workshop.room}`} />
+      <SectionHeading title="Workshop Schedule" subtitle={`${workshop.eventDay}, ${workshop.eventDates} · All times ${workshop.timeZone} · Talks in ${workshop.room}`} />
       <div class="schedule-list reveal">
         {schedule.map((item) => (
           <div class="schedule-item">
@@ -65,6 +65,7 @@ const speakerCards = speakers.map((speaker) => ({
             <div>
               <h3>{item.title}</h3>
               {item.detail && <p>{item.detail}</p>}
+              {item.href && <a href={withBase(item.href)}>View poster assignments</a>}
             </div>
           </div>
         ))}
