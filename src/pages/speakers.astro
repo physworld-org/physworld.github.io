@@ -55,9 +55,9 @@ const speakerCards = speakers.map((speaker) => ({
     </div>
   </section>
 
-  <section class="section section-alt">
+  <section id="program" class="section section-alt">
     <div class="container">
-      <SectionHeading title="Workshop Program" subtitle={`${workshop.eventDay}, ${workshop.eventDates} · Room ${workshop.room}`} />
+      <SectionHeading title="Workshop Schedule" subtitle={`${workshop.eventDay}, ${workshop.eventDates} · All times ${workshop.timeZone} · Room ${workshop.room}`} />
       <div class="schedule-list reveal">
         {schedule.map((item) => (
           <div class="schedule-item">

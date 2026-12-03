@@ -14,7 +14,7 @@ export const workshop = {
   displayDates: "December 13",
   eventDay: "Sunday",
   eventDateISO: "2026-12-13",
-  eventTime: "08:00–17:00",
+  eventTime: "09:00–16:00",
   timeZone: "EST",
   room: "C202–C204",
   specialRequests: "Streaming and recording",
@@ -303,9 +303,34 @@ export const speakers = [
 
 export const schedule = [
   {
-    time: `${workshop.eventTime} ${workshop.timeZone}`,
-    title: "PhysWorldAI Workshop",
-    detail: "Detailed session schedule will be announced.",
+    time: "09:00–10:00",
+    title: "nuReasoning Challenge",
+    detail: "Planning and reasoning for end-to-end autonomous driving",
+  },
+  {
+    time: "10:10–11:00",
+    title: "William T. Freeman (Bill)",
+    detail: "Invited talk · Massachusetts Institute of Technology",
+  },
+  {
+    time: "11:10–12:00",
+    title: "Noah Snavely",
+    detail: "Invited talk · Cornell University / Cornell Tech / Google DeepMind",
+  },
+  {
+    time: "13:10–14:00",
+    title: "Chelsea Finn",
+    detail: "Invited talk · Stanford University",
+  },
+  {
+    time: "14:10–15:00",
+    title: "Anima Anandkumar",
+    detail: "Invited talk · Caltech",
+  },
+  {
+    time: "15:10–16:00",
+    title: "Award Winners Announcement",
+    detail: "",
   },
 ];
 
