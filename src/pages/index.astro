@@ -2,6 +2,7 @@
 import Layout from "../layouts/Layout.astro";
 import Nav from "../components/Nav.astro";
 import PersonCard from "../components/PersonCard.astro";
+import PaperAwards from "../components/PaperAwards.astro";
 import SectionHeading from "../components/SectionHeading.astro";
 import Footer from "../components/Footer.astro";
 import EventDetails from "../components/EventDetails.astro";
@@ -62,6 +63,7 @@ const keyDates = workshop.dates;
       <EventDetails />
       <div class="cta-row reveal">
         <a class="btn primary" href={withBase("cfp")}>Call for Papers</a>
+        <a class="btn ghost" href="#awards">Paper Awards</a>
         <a class="btn ghost" href={withBase("speakers")}>Invited Speakers</a>
         <a class="btn ghost" href="#committee">Award Committee</a>
       </div>
@@ -100,6 +102,8 @@ const keyDates = workshop.dates;
       </div>
     </div>
   </section>
+
+  <PaperAwards />
 
   <section id="topics" class="section section-alt">
     <div class="container">

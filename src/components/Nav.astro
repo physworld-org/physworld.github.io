@@ -7,6 +7,7 @@ const { currentPage = "/" } = Astro.props;
 
 const links = [
   { href: withBase("#overview"), current: "/#overview", label: "Overview" },
+  { href: withBase("#awards"), current: "/#awards", label: "Awards" },
   { href: withBase("#program"), current: "/#program", label: "Schedule" },
   { href: withBase("posters/"), current: "/posters", label: "Posters" },
   { href: withBase("cfp"), current: "/cfp", label: "Submission" },
@@ -228,7 +229,7 @@ const links = [
     transition: all 0.3s;
   }
 
-  @media (max-width: 1200px) {
+  @media (max-width: 1440px) {
     .nav-container {
       width: 100%;
       justify-content: center;

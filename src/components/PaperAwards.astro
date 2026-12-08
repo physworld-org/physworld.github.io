@@ -1,0 +1,55 @@
+---
+import SectionHeading from "./SectionHeading.astro";
+import { paperAwards } from "../data/awards";
+---
+
+<section id="awards" class="section paper-awards">
+  <div class="container">
+    <SectionHeading title="Paper Awards" subtitle="PhysWorldAI · NeurIPS 2026" />
+    <p class="awards-intro reveal">Congratulations to our award recipients and Best Paper Finalist.</p>
+    <div class="award-grid reveal-stagger">
+      {paperAwards.map((award) => (
+        <article class:list={["award-card", { finalist: award.finalist }]} aria-labelledby={`award-paper-${award.paperNumber}`}>
+          <div class="award-label">
+            <span class="award-sponsor">{award.sponsor}</span>
+            <span class="award-distinction">{award.distinction}</span>
+          </div>
+          <h3 id={`award-paper-${award.paperNumber}`}>
+            <a href={award.url} target="_blank" rel="noopener noreferrer">{award.title}</a>
+          </h3>
+          <p class="award-authors">{award.authors.join(", ")}</p>
+          <a class="award-paper-link" href={award.url} target="_blank" rel="noopener noreferrer" aria-label={`Read paper ${award.paperNumber} on OpenReview`}>
+            Read on OpenReview <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .paper-awards { background: linear-gradient(180deg, rgba(243, 179, 93, 0.035), transparent); }
+  .awards-intro { margin: -1.8rem auto 2.4rem; text-align: center; color: var(--text-secondary); }
+  .award-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+  .award-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1.8rem;
+    border: 1px solid rgba(243, 179, 93, 0.24);
+    border-top: 3px solid var(--accent);
+    border-radius: var(--radius);
+    background: linear-gradient(150deg, rgba(243, 179, 93, 0.075), rgba(255, 255, 255, 0.025));
+  }
+  .award-label { display: flex; flex-direction: column; gap: 0.45rem; margin-bottom: 1.6rem; }
+  .award-sponsor { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-bright); }
+  .award-distinction { font-family: var(--font-display); font-size: 1.65rem; font-weight: 600; color: var(--accent-bright); line-height: 1.15; }
+  h3 { font-family: var(--font-body); font-size: 1.12rem; line-height: 1.5; font-weight: 600; margin-bottom: 1rem; }
+  h3 a { color: var(--text); text-decoration: none; }
+  h3 a:hover { color: var(--accent-bright); }
+  .award-authors { font-size: 0.9rem; line-height: 1.75; color: var(--text-secondary); margin-bottom: 1.8rem; }
+  .award-paper-link { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--glass-border); color: var(--accent-bright); font-size: 0.85rem; font-weight: 600; text-decoration: none; }
+  .award-paper-link:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+  .finalist { border-color: rgba(105, 214, 200, 0.24); border-top-color: var(--mint); background: linear-gradient(150deg, rgba(105, 214, 200, 0.06), rgba(255, 255, 255, 0.025)); }
+  .finalist .award-sponsor, .finalist .award-distinction, .finalist .award-paper-link { color: var(--mint); }
+  @media (max-width: 900px) { .award-grid { grid-template-columns: 1fr; } .award-card { padding: 1.5rem; } }
+</style>
