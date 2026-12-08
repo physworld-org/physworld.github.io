@@ -366,6 +366,12 @@ export const sponsors = [
     url: "https://www.2077ai.com/",
   },
   {
+    name: "AIX (Academia-Industry X)",
+    commitment: "Workshop Sponsor",
+    image: "assets/sponsor/aix.png",
+    url: "https://academiaindustryx.github.io/",
+  },
+  {
     name: "CyberBrain",
     commitment: "Workshop Sponsor",
     image: "assets/sponsor/cyberbrain_new.png",
