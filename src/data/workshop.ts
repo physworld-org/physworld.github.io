@@ -312,35 +312,35 @@ export const posterSession = {
 
 export const schedule = [
   {
-    time: "09:00–10:00",
+    time: "09:00–10:10",
     title: "nuReasoning Challenge",
-    detail: "Planning and reasoning for end-to-end autonomous driving",
+    detail: "Planning and reasoning for end-to-end autonomous driving · Q&A 10:00–10:10",
   },
   {
-    time: "10:10–11:00",
+    time: "10:10–11:10",
     title: "William T. Freeman (Bill)",
-    detail: "Invited talk · Massachusetts Institute of Technology",
+    detail: "Invited talk · Massachusetts Institute of Technology · Q&A 11:00–11:10",
   },
   {
-    time: "11:10–12:00",
+    time: "11:10–12:10",
     title: "Noah Snavely",
-    detail: "Invited talk · Cornell University / Cornell Tech / Google DeepMind",
+    detail: "Invited talk · Cornell University / Cornell Tech / Google DeepMind · Q&A 12:00–12:10",
   },
   {
-    time: posterSession.time,
+    time: "12:10–13:10",
     title: posterSession.title,
-    detail: `${posterSession.room} · Boards ${posterSession.frontBoards} and ${posterSession.backBoards}`,
+    detail: `${posterSession.time} in ${posterSession.room} (boards ${posterSession.frontBoards} and ${posterSession.backBoards}) · 13:00–13:10 return to C202–C204`,
     href: posterSession.href,
   },
   {
-    time: "13:10–14:00",
+    time: "13:10–14:10",
     title: "Chelsea Finn",
-    detail: "Invited talk · Stanford University",
+    detail: "Invited talk · Stanford University · Q&A 14:00–14:10",
   },
   {
-    time: "14:10–15:00",
+    time: "14:10–15:10",
     title: "Anima Anandkumar",
-    detail: "Invited talk · Caltech",
+    detail: "Invited talk · Caltech · Q&A 15:00–15:10",
   },
   {
     time: "15:10–16:00",
